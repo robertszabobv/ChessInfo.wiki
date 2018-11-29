@@ -18,4 +18,12 @@
  
 ** For details, or if you are setting up the database on a remote server instead of local, please check this article: https://blogs.msdn.microsoft.com/ericparvin/2015/04/14/how-to-add-the-applicationpoolidentity-to-a-sql-server-login/
 
+## Setting up the Visual Studio solution
+- Open the [project folder]\ChessIno.Api\ChessIno.Api.sln in Visual Studio 2017
+- In the following files, locate and update the connection string accordingly to your environment (if you were following the steps by now on the local machine, the connection string should be fine):
+  - ChessInfo.Api -> appsettings.json
+  - ChessInfo.Repository.Tests -> appsettings.json
+- Compile the solution and make sure there are no compilation errors;
+- In order to validate the entire setup, run all the unit tests in the solution and make sure all passed.
+- In Sql Management Studio, open ClearData.sql file from the application root folder and execute the script. This will clear all the data inserted by the integration tests, so you can run the application 
 
