@@ -30,5 +30,5 @@
 ## Running the application
 - Open a web browser and type http://localhost in the addressbar;
 or
-- In IIS Manager, on the left pane, select the 'ChessInfo' site under the 'Sites' node; from the right pane, click on "Browse localhost on *:80 (http)
+- In IIS Manager, on the left pane, select the 'ChessInfo' site under the 'Sites' node; from the right pane, click on "Browse localhost on *:80 (http)"
 
