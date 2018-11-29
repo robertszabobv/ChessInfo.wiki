@@ -32,3 +32,6 @@
 or
 - In IIS Manager, on the left pane, select the 'ChessInfo' site under the 'Sites' node; from the right pane, click on "Browse localhost on *:80 (http)"
 
+Recommended coding tools:
+- Visual Studio 2017 (any edition) for the ChessIno.Api.sln solution;
+- Visual Studio Code for the Web UI (open [project folder]\WebUI\app folder)
