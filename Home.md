@@ -20,10 +20,15 @@
 
 ## Setting up the Visual Studio solution
 - Open the [project folder]\ChessIno.Api\ChessIno.Api.sln in Visual Studio 2017
-- In the following files, locate and update the connection string accordingly to your environment (if you were following the steps by now on the local machine, the connection string should be fine):
+- In the following files, locate and update the connection string accordingly to your environment (if you were following the steps by now on the local machine, the connection strings should be fine):
   - ChessInfo.Api -> appsettings.json
   - ChessInfo.Repository.Tests -> appsettings.json
 - Compile the solution and make sure there are no compilation errors;
 - In order to validate the entire setup, run all the unit tests in the solution and make sure all passed.
-- In Sql Management Studio, open ClearData.sql file from the application root folder and execute the script. This will clear all the data inserted by the integration tests, so you can run the application 
+- In Sql Management Studio, open ClearData.sql file from the application root folder and execute the script. This will clear all the data inserted by the integration tests, so you can start the application with no data.
+
+## Running the application
+- Open a web browser and type http://localhost in the addressbar;
+or
+- In IIS Manager, on the left pane, select the 'ChessInfo' site under the 'Sites' node; from the right pane, click on "Browse localhost on *:80 (http)
 
