@@ -16,6 +16,6 @@
 - Once the script has run successfully, in Sql Management Studio, expand Databases/ChessInfo/Security/Users;
 - Right click IIS APPPOOL\ChessInfo -> Properties -> Membership and select db_owner;
  
-* For details, or if you are setting up the database on a remote server instead of local, please check this article: https://blogs.msdn.microsoft.com/ericparvin/2015/04/14/how-to-add-the-applicationpoolidentity-to-a-sql-server-login/
+** For details, or if you are setting up the database on a remote server instead of local, please check this article: https://blogs.msdn.microsoft.com/ericparvin/2015/04/14/how-to-add-the-applicationpoolidentity-to-a-sql-server-login/
 
 
