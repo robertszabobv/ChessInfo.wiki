@@ -10,7 +10,7 @@
   - Make sure both the ChessInfo and api applications use the same application pool (created and set by default). It should be named 'ChessInfo';
   - In IIS Manager, left pane, Application Pools node, make sure Chess info uses the 'ApplicationPoolIdentity' identity
 
-## Setitng up the Database
+## Setitng up the Database (**)
 - Open Sql Server Management Studio and create a new database 'ChessInfo' with default settings;
 - From the application folder, open 'LoginAndUserCreation.sql' in Sql Server Management Studio and execute it;
 - Once the script has run successfully, in Sql Management Studio, expand Databases/ChessInfo/Security/Users;
