@@ -25,7 +25,7 @@
   - ChessInfo.Repository.Tests -> appsettings.json
 - Compile the solution and make sure there are no compilation errors;
 - In order to validate the entire setup, run all the unit tests in the solution and make sure all passed.
-- In Sql Management Studio, open ClearData.sql file from the application root folder and execute the script. This will clear all the data inserted by the integration tests, so you can start the application with no data.
+- In Sql Management Studio, open ClearData.sql file from the application root folder and execute the script. This will clear all the data inserted by the integration tests, so you can start the application clean.
 
 ## Running the application
 - Open a web browser and type http://localhost in the addressbar;
